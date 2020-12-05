@@ -1,6 +1,19 @@
 # Gaming Interface Command Server (Windows/Future?)
 ## Installation
 * [Download Zip](https://github.com/Terence-D/GamingInterfaceCommandServer/releases)
+
+## Description
+This is part of a two app system that allows the use of a remote device (Tablet or Phone) to provide input into a PC game or application. This software is the Windows Server and runs on your Windows PC. It talks to GIC for Android - https://github.com/Terence-D/GamingInterfaceClientAndroid/wiki and will accept commands from it and pass it off to whatever application or game you have set it for. For example if you play a space simulator, you can add custom buttons for Comms, Warp Drive, Power control, etc and have it accessible at your fingertips without remembering complex keystrokes.
+
+## Features
+
+* Open Source and Free!
+* Simple http based connection, making it easy for people to write their own clients
+* Supports multiple devices connecting to the server. Use one Tablet for your ship Systems, another for Comms!
+* Supports practically any game
+* More features to be worked on like cross platform (Linux, Mac, etc)!
+
+
 ## Starting and running the Server
 **Note:  I am attempting to get around this, however it _might_ require Admin access rights to start a Network Server.  One of the many reasons I wanted this open source so people can verify this software is all above board. :)**
 1.  Extract the files from above to a location of your choosing (I'll look at adding an installer)
@@ -19,3 +32,5 @@ https://www.groovypost.com/howto/find-windows-10-device-ip-address/
 ### Firewall ###
 If you are running a firewall, and I hope that you are, you may need to open up the port (see above) to allow the client to see this server.  If so, try the information in this link:
 https://www.tomshardware.com/news/how-to-open-firewall-ports-in-windows-10,36451.html
+
+Any other issues please add to the Issue tracker, or contact me at support [ a]t coffeeshopstudio.ca
