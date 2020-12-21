@@ -1,15 +1,14 @@
 # Gaming Interface Command Server (Windows/Linux)
-  * [Installation](#installation)
-  * [Description](#description)
-  * [Features](#features)
-  * [Starting and running the Server](#starting-and-running-the-server)
-    + [Windows](#windows)
-    + [Linux / Console](#linux---console)
-  * [Notes](#notes)
+  * [Installation](#Installation)
+  * [Description](#Description)
+  * [Features](#Features)
+  * [Starting and running the Server](#Starting-and-running-the-server)
+    + [Windows](#Windows)
+    + [Linux](#Linux)
+    + [Console](#Console)
+  * [Notes](#Notes)
     + [IP Address](#ip-address)
     + [Firewall](#firewall)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## Installation
 * [Download Zip](https://github.com/Terence-D/GamingInterfaceCommandServer/releases)
@@ -35,12 +34,14 @@ This is part of a two app system that allows the use of a remote device (Tablet 
 *  Password:  This is the password to prevent just anyone from connecting to the server.  The GIC Client needs to use the same password, and must be at least 6 characters long
 *  Application:  This is the "name" of the application window.  For example Star Citizen uses "Star Citizen" (without quotes).  Notepad by default is "Untitled - Notepad"  You can also select from the drop down list at the bottom left to see all running applications.
 
-### Linux / Console
+### Linux
 Linux support is, for now, limited to the command line.  This will also work on Windows however - after following the steps above to extract, run the following command from that folder:
 
 `GIC.Console --port 8091 --password 12345678 --app AppWindowName`
 
 replace 8091, 12345678, and AppWindowName as appropriate
+### Console
+See [Linux](#Linux)
 
 **Click Start to begin!**  You can now use the GIC Client - located here: https://github.com/Terence-D/GamingInterfaceClientAndroid
 ## Notes
