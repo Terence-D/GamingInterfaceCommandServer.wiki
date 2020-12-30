@@ -32,8 +32,8 @@ This is part of a two app system that allows the use of a remote device (Tablet 
 *  Password:  This is the password to prevent just anyone from connecting to the server.  The GIC Client needs to use the same password, and must be at least 6 characters long
 *  Application:  This is the "name" of the application window.  For example Star Citizen uses "Star Citizen" (without quotes).  Notepad by default is "Untitled - Notepad"  You can also select from the drop down list at the bottom left to see all running applications.
 
-#### Console
-See [Linux](#Linux)
+#### Command Line
+See [Linux](#Linux), but use GIC instead of GIC.Console
 
 ### Linux
 Linux support is, for now, limited to the command line.  This will also work on Windows however - after following the steps above to extract, run the following command from that folder:
