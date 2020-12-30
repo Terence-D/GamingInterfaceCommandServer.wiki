@@ -5,7 +5,6 @@
   * [Starting and running the Server](#Starting-and-running-the-server)
     + [Windows](#Windows)
     + [Linux](#Linux)
-    + [Console](#Console)
   * [Notes](#Notes)
     + [IP Address](#ip-address)
     + [Firewall](#firewall)
@@ -26,7 +25,6 @@ This is part of a two app system that allows the use of a remote device (Tablet 
 
 ## Starting and running the Server
 ### Windows
-**Note:  I am attempting to get around this, however it _might_ require Admin access rights to start a Network Server.  One of the many reasons I wanted this open source so people can verify this software is all above board. :)**
 1.  Extract the files from above to a location of your choosing (I'll look at adding an installer)
 1.  Run the Application.  If asked, approve running it as Administrator.
 1.  Three fields to be entered:
@@ -34,14 +32,19 @@ This is part of a two app system that allows the use of a remote device (Tablet 
 *  Password:  This is the password to prevent just anyone from connecting to the server.  The GIC Client needs to use the same password, and must be at least 6 characters long
 *  Application:  This is the "name" of the application window.  For example Star Citizen uses "Star Citizen" (without quotes).  Notepad by default is "Untitled - Notepad"  You can also select from the drop down list at the bottom left to see all running applications.
 
+#### Console
+See [Linux](#Linux)
+
 ### Linux
 Linux support is, for now, limited to the command line.  This will also work on Windows however - after following the steps above to extract, run the following command from that folder:
 
-`GIC.Console --port 8091 --password 12345678 --app AppWindowName`
+`GIC.Console --app AppWindowName`
 
-replace 8091, 12345678, and AppWindowName as appropriate
-### Console
-See [Linux](#Linux)
+running this will use the already set port and encrypted password from appsettings.json
+
+`GIC.Console --port 8091 --password 12345678 --app AppWindowName` 
+
+replace 8091, 12345678, and AppWindowName as appropriate, this will also save the password and port to appsettings.json for the future
 
 **Click Start to begin!**  You can now use the GIC Client - located here: https://github.com/Terence-D/GamingInterfaceClientAndroid
 ## Notes
